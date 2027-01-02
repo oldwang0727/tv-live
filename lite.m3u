@@ -1,11 +1,11 @@
 #EXTM3U
-#<旁路由每日测速 2027-01-02 06:41> 候选 1649 条 → 可用 1270 条
+#<旁路由每日测速 2027-01-02 12:42> 候选 1649 条 → 可用 1255 条
 #EXTINF:-1 group-title="📺央视频道",CCTV-1
 http://www.cdnstv.com:6398/hls/1/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-1
 http://120.238.94.82:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-1
-http://222.240.44.42:12810/newlive/live/hls/1/live.m3u8
+http://120.40.39.246:352/newlive/live/hls/1/live.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-2
 http://www.cdnstv.com:6398/hls/2/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-2
@@ -13,23 +13,23 @@ http://120.238.94.82:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-2
 http://120.40.39.246:352/newlive/live/hls/2/live.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-3
-http://183.11.239.36:808/hls/91/index.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-3
 http://www.cdnstv.com:6398/hls/3/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-3
+http://183.11.239.36:808/hls/91/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-3
 http://gmxw.7766.org:808/hls/91/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-4
-http://183.11.239.36:808/hls/67/index.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-4
 http://183.11.239.36:808/hls/77/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-4
+http://183.11.239.36:808/hls/67/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-4
 http://120.211.62.180:8000/hls/4/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-5
 http://218.77.84.102:85/tsfile/live/161/2016_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="📺央视频道",CCTV-5
-http://183.11.239.36:808/hls/93/index.m3u8
+http://www.cdnstv.com:6398/hls/5/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-5
-http://27.129.145.110:4433/hls/5/index.m3u8
+http://gmxw.7766.org:808/hls/93/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-5+
 http://218.77.84.102:85/tsfile/live/162/2017_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="📺央视频道",CCTV-5+
@@ -43,9 +43,9 @@ http://www.cdnstv.com:6398/hls/6/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-6
 http://183.11.239.36:808/hls/94/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-7
-http://27.129.145.110:4433/hls/7/index.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-7
 http://www.cdnstv.com:6398/hls/7/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-7
+http://27.129.145.110:4433/hls/7/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-7
 http://122.136.195.178:8085/hls/7/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-8
@@ -53,23 +53,23 @@ http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-8
 http://www.cdnstv.com:6398/hls/8/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-8
-http://183.11.239.36:808/hls/96/index.m3u8
+http://gmxw.7766.org:808/hls/96/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-9
 http://120.211.62.180:8000/hls/9/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-9
 http://www.cdnstv.com:6398/hls/9/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-9
-http://120.238.94.82:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
+http://218.13.139.26:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-10
 http://www.cdnstv.com:6398/hls/10/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-10
 http://120.238.94.82:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-10
-http://221.226.51.220:50081/newlive/live/hls/11/live.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-11
-http://120.238.94.82:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+http://118.122.144.115:8888/newlive/live/hls/11/live.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-11
 http://122.136.195.178:8085/hls/11/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-11
+http://27.129.145.110:4433/hls/11/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-11
 http://www.cdnstv.com:6398/hls/11/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-12
@@ -81,51 +81,51 @@ http://120.238.94.82:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-13
 http://8.138.7.223/so/tool/live/20261201111447_00012.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-13
-http://27.129.145.110:4433/hls/13/index.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-13
 http://www.cdnstv.com:6398/hls/13/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-13
+http://27.129.145.110:4433/hls/13/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-14
 http://www.cdnstv.com:6398/hls/14/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-14
-http://120.238.94.82:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
+http://218.13.139.26:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-14
-http://183.250.156.180:9999/newlive/live/hls/15/live.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-15
-http://gmxw.7766.org:808/hls/102/index.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-15
-http://www.cdnstv.com:6398/hls/15/index.m3u8
+http://120.238.94.82:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-15
 http://120.211.62.180:8000/hls/15/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-15
+http://183.11.239.36:808/hls/102/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-15
+http://gmxw.7766.org:808/hls/102/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-16
 http://gmxw.7766.org:808/hls/169/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-16
 http://27.129.145.110:4433/hls/16/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-16
-http://120.198.84.146:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.250.156.180:9999/newlive/live/hls/17/live.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-17
 http://www.cdnstv.com:6398/hls/17/index.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-17
 http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道",CCTV-17
-http://120.198.84.146:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="📡卫视频道",北京卫视
-http://120.211.62.180:8000/hls/19/index.m3u8
+http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",北京卫视
 http://183.11.239.36:808/hls/41/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",北京卫视
+http://120.211.62.180:8000/hls/19/index.m3u8
+#EXTINF:-1 group-title="📡卫视频道",北京卫视
 http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="📡卫视频道",天津卫视
-http://183.11.239.36:808/hls/42/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",天津卫视
 http://120.211.62.180:8000/hls/20/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",天津卫视
-http://120.40.39.246:352/newlive/live/hls/32/live.m3u8
+http://183.11.239.36:808/hls/42/index.m3u8
+#EXTINF:-1 group-title="📡卫视频道",天津卫视
+http://219.159.91.10:8801/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",河北卫视
-http://120.76.248.139/live/bfgd/4200000108.m3u8
+http://120.211.62.180:8000/hls/16/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",河北卫视
 http://183.11.239.36:808/hls/54/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",河北卫视
-http://120.211.62.180:8000/hls/16/index.m3u8
+http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",山西卫视
 http://120.211.62.180:8000/hls/37/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",山西卫视
@@ -133,11 +133,11 @@ http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 #EXTINF:-1 group-title="📡卫视频道",山西卫视
 http://119.39.9.8:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="📡卫视频道",内蒙古卫视
-http://120.76.248.139/live/bfgd/4200000110.m3u8
-#EXTINF:-1 group-title="📡卫视频道",内蒙古卫视
 http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
 #EXTINF:-1 group-title="📡卫视频道",内蒙古卫视
 http://121.57.88.206:898/hls/19/index.m3u8
+#EXTINF:-1 group-title="📡卫视频道",内蒙古卫视
+http://183.62.8.58:50085/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",辽宁卫视
 http://183.11.239.36:808/hls/47/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",辽宁卫视
@@ -151,11 +151,11 @@ http://183.11.239.36:808/hls/10/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",吉林卫视
 http://120.211.62.180:8000/hls/35/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
-http://120.76.248.139/live/bfgd/4200000095.m3u8
-#EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
 http://183.11.239.36:808/hls/48/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
 http://120.211.62.180:8000/hls/25/index.m3u8
+#EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
+http://27.129.145.110:4433/hls/34/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",东方卫视
 http://120.211.62.180:8000/hls/30/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",东方卫视
@@ -173,7 +173,7 @@ http://183.11.239.36:808/hls/37/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",浙江卫视
 http://183.62.8.58:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",浙江卫视
-http://101.66.198.104:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
+http://120.238.94.82:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",安徽卫视
 http://120.211.62.180:8000/hls/27/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",安徽卫视
@@ -181,23 +181,23 @@ http://183.11.239.36:808/hls/40/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",安徽卫视
 http://gmxw.7766.org:808/hls/40/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",东南卫视
-http://120.76.248.139/live/bfgd/4200000483.m3u8
-#EXTINF:-1 group-title="📡卫视频道",东南卫视
 http://120.40.39.246:352/newlive/live/hls/19/live.m3u8
 #EXTINF:-1 group-title="📡卫视频道",东南卫视
-http://218.104.239.114:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.211.62.180:8000/hls/33/index.m3u8
+#EXTINF:-1 group-title="📡卫视频道",东南卫视
+http://120.238.94.82:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📡卫视频道",江西卫视
+http://120.211.62.180:8000/hls/31/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",江西卫视
 http://183.11.239.36:808/hls/44/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",江西卫视
 http://27.129.145.110:4433/hls/36/index.m3u8
-#EXTINF:-1 group-title="📡卫视频道",江西卫视
-http://120.211.62.180:8000/hls/31/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",山东卫视
-http://120.76.248.139/live/bfgd/4200000099.m3u8
+http://120.211.62.180:8000/hls/22/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",山东卫视
 http://183.11.239.36:808/hls/43/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",山东卫视
-http://120.211.62.180:8000/hls/22/index.m3u8
+http://120.224.84.170:8085/hls/8/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",河南卫视
 http://183.11.239.36:808/hls/51/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",河南卫视
@@ -207,9 +207,9 @@ http://183.62.8.58:50085/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",湖北卫视
 http://183.11.239.36:808/hls/46/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",湖北卫视
-http://101.66.199.59:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
 #EXTINF:-1 group-title="📡卫视频道",湖北卫视
-http://101.66.198.104:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+http://183.62.8.58:50085/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",湖南卫视
 http://218.77.84.102:85/tsfile/live/145/2001_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="📡卫视频道",湖南卫视
@@ -229,11 +229,11 @@ http://183.62.8.58:50085/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",广西卫视
 http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",海南卫视
-http://120.76.248.139/live/bfgd/4200000473.m3u8
-#EXTINF:-1 group-title="📡卫视频道",海南卫视
 http://183.11.239.36:808/hls/124/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",海南卫视
 http://218.77.84.102:85/tsfile/live/183/2037_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="📡卫视频道",海南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 #EXTINF:-1 group-title="📡卫视频道",重庆卫视
 http://120.211.62.180:8000/hls/32/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",重庆卫视
@@ -249,9 +249,9 @@ http://27.129.145.110:4433/hls/35/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",贵州卫视
 http://183.11.239.36:808/hls/49/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",贵州卫视
-http://120.238.94.82:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="📡卫视频道",贵州卫视
 http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
+#EXTINF:-1 group-title="📡卫视频道",贵州卫视
+http://120.238.94.82:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",云南卫视
 http://183.11.239.36:808/hls/52/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",云南卫视
@@ -269,25 +269,25 @@ http://120.211.62.180:8000/hls/36/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",陕西卫视
 http://183.62.8.58:50085/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",陕西卫视
-http://222.169.85.8:9901/tsfile/live/0136_1.m3u8
+http://116.77.33.98:44330/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="📡卫视频道",甘肃卫视
 http://183.11.239.36:808/hls/119/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",甘肃卫视
-http://101.23.150.94:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="📡卫视频道",甘肃卫视
 http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
-#EXTINF:-1 group-title="📡卫视频道",青海卫视
-http://120.76.248.139/live/bfgd/4200000111.m3u8
+#EXTINF:-1 group-title="📡卫视频道",甘肃卫视
+http://101.23.150.94:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",青海卫视
 http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",青海卫视
 http://183.62.8.58:50085/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="📡卫视频道",宁夏卫视
-http://120.76.248.139/live/bfgd/4200000118.m3u8
+#EXTINF:-1 group-title="📡卫视频道",青海卫视
+http://120.198.84.146:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",宁夏卫视
 http://183.129.255.66:8480/hls/48/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",宁夏卫视
 http://120.238.94.82:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📡卫视频道",宁夏卫视
+http://120.198.84.146:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",新疆卫视
 http://183.62.8.58:50085/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",新疆卫视
@@ -295,11 +295,11 @@ http://120.238.94.82:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",新疆卫视
 http://112.99.193.34:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",深圳卫视
+http://183.11.239.36:808/hls/45/index.m3u8
+#EXTINF:-1 group-title="📡卫视频道",深圳卫视
 http://gmxw.7766.org:808/hls/45/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",深圳卫视
 http://120.211.62.180:8000/hls/21/index.m3u8
-#EXTINF:-1 group-title="📡卫视频道",深圳卫视
-http://183.11.239.36:808/hls/45/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",厦门卫视
 http://183.250.156.180:9999/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 group-title="📡卫视频道",厦门卫视
@@ -309,7 +309,7 @@ http://183.62.8.58:50085/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",兵团卫视
 http://120.238.94.82:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📡卫视频道",兵团卫视
-http://183.11.239.36:808/hls/7/index.m3u8
+http://61.138.99.166:10080/hls/89/index.m3u8
 #EXTINF:-1 group-title="☘️湖南频道",湖南电影
 http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="☘️湖南频道",湖南经视
@@ -329,9 +329,9 @@ http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="☘️湖南频道",湖南公共
 http://119.39.9.8:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="☘️湖南频道",湖南国际
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9NDIuNDkuMjQuMjA4JnRlcm09MSZtYWNpZD0mcWlkPSZyYXV0aF9lbmFibGU9b2ZmJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODg3MDgwMyZ1dWlkPTcyNWY2NmQ4OGQzYjRkMzg4ZmVkOTVlODRkM2U3ODAxJnM9NmFjZWNiNTFhNmJjMzdkNjIxMjYyMmEzZTJlM2NlN2EmdWlkPSZuZHY9cGNfY2xpZW50LVBDd2ViXzEuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9NDIuNDkuMjQuMjA4JnRlcm09MSZtYWNpZD0mcWlkPSZyYXV0aF9lbmFibGU9b2ZmJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODg5MjQwMiZ1dWlkPTQ2NzUxYzFjZDY1ODQ4ZjU4YmY4MWI4N2Q4YjRkMDhlJnM9MTY4NzdjZTg3ZjY5NWJhYjdmNDY4YzQ1MWMxOTVhMTQmdWlkPSZuZHY9cGNfY2xpZW50LVBDd2ViXzEuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
 #EXTINF:-1 group-title="☘️湖南频道",湖南国际
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9NDIuNDkuMjQuMjA4JnRlcm09MSZtYWNpZD0mcWlkPSZyYXV0aF9lbmFibGU9b2ZmJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODg0OTIwMiZ1dWlkPWZiZmY1OGJhZThlNTRlZWI5YmNiMDhlMDY3MzZkNjYwJnM9MjY4MmI4NjE4NzUwYTY4MjJhMmQwZWRiYWRjYTI5Y2UmdWlkPSZuZHY9cGNfY2xpZW50LVBDd2ViXzEuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9NDIuNDkuMjQuMjA4JnRlcm09MSZtYWNpZD0mcWlkPSZyYXV0aF9lbmFibGU9b2ZmJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODg3MDgwMyZ1dWlkPTcyNWY2NmQ4OGQzYjRkMzg4ZmVkOTVlODRkM2U3ODAxJnM9NmFjZWNiNTFhNmJjMzdkNjIxMjYyMmEzZTJlM2NlN2EmdWlkPSZuZHY9cGNfY2xpZW50LVBDd2ViXzEuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
 #EXTINF:-1 group-title="☘️湖南频道",湖南教育
 http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="☘️湖南频道",湖南教育
@@ -341,13 +341,13 @@ http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="☘️湖南频道",金鹰卡通
 http://183.62.8.58:50085/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="☘️湖南频道",金鹰卡通
-http://120.238.94.82:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.196.235.42:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="☘️湖南频道",金鹰纪实
 http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="☘️湖南频道",金鹰纪实
 http://183.11.239.36:808/hls/171/index.m3u8
 #EXTINF:-1 group-title="☘️湖南频道",金鹰纪实
-http://120.238.84.45:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.196.235.42:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="☘️湖南频道",快乐垂钓
 http://39.165.39.49:19901/tsfile/live/1115_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="☘️湖南频道",湖南湘潭综合
